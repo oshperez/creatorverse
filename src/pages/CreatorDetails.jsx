@@ -10,7 +10,7 @@ export default function CreatorDetails() {
   useEffect(() => {
     async function fetchCreator() {
       const { data } = await supabase
-        .from("creators")
+        .from("creatorverse_creators")
         .select("*")
         .eq("id", id)
         .single();
@@ -22,7 +22,7 @@ export default function CreatorDetails() {
   }, [id]);
 
   async function handleDelete() {
-    await supabase.from("creators").delete().eq("id", id);
+    await supabase.from("creatorverse_creators").delete().eq("id", id);
 
     navigate("/");
   }

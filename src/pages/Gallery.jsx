@@ -1,14 +1,15 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../supabase";
 import CreatorCard from "../components/CreatorCard";
-import { Link } from "react-router-dom";
 
 export default function Gallery() {
   const [creators, setCreators] = useState([]);
 
   useEffect(() => {
     async function fetchCreators() {
-      const { data, error } = await supabase.from("creators").select("*");
+      const { data, error } = await supabase
+        .from("creatorverse_creators")
+        .select("*");
 
       if (!error) setCreators(data);
     }

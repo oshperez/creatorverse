@@ -16,12 +16,16 @@ export default function CreatorForm() {
     if (id) {
       async function fetchCreator() {
         const { data } = await supabase
-          .from("creators")
+          .from("creatorverse_creators")
           .select("*")
-          .eq("id", id)
+          .eq("id", Number(id))
           .single();
 
-        setForm(data);
+        setForm({
+          name: data.name,
+          url: data.url,
+          description: data.description,
+        });
       }
 
       fetchCreator();
@@ -36,9 +40,12 @@ export default function CreatorForm() {
     e.preventDefault();
 
     if (id) {
-      await supabase.from("creators").update(form).eq("id", id);
+      await supabase
+        .from("creatorverse_creators")
+        .update(form)
+        .eq("id", Number(id));
     } else {
-      await supabase.from("creators").insert([form]);
+      await supabase.from("creatorverse_creators").insert([form]);
     }
 
     navigate("/");
@@ -71,7 +78,7 @@ export default function CreatorForm() {
       />
 
       <button className="btn" type="submit">
-        {id ? "Update Creator" : "Create Creator"}
+        {id ? "Update Creator" : "Add Creator"}
       </button>
     </form>
   );

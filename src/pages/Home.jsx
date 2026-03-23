@@ -7,7 +7,9 @@ export default function Home() {
 
   useEffect(() => {
     async function fetchCreators() {
-      const { data, error } = await supabase.from("creators").select("*");
+      const { data, error } = await supabase
+        .from("creatorverse_creators")
+        .select("*");
 
       if (!error) setCreators(data);
     }
