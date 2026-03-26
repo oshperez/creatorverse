@@ -1,12 +1,10 @@
 # Project name: Creatorverse
 
-About this web app: **CreatorHub is a React-based web application that allows users to view, add, edit, and delete their favorite content creators. Each creator has a dedicated details page displaying their information, and all data is managed through a Supabase backend.**
+## Description
 
-Time spent: **8 hours**
+Creatorverse is a React-based web application that allows users to view, add, edit, and delete their favorite content creators. Each creator has a dedicated details page displaying their information, and all data is managed through a Supabase backend.\*\*
 
-## Required Features
-
-The following **required** functionality is completed:
+## Main Features
 
 - [x] **A logical component structure in React is used to create the frontend of the app**
 - [x] **At least five content creators are displayed on the homepage of the app**
@@ -20,8 +18,6 @@ The following **required** functionality is completed:
 
 ## Video Walkthrough
 
-Here's a walkthrough of implemented required features:
-
 <div>
     <a href="https://www.loom.com/share/36a0c9abf2044139981fc357f1f0417b">
       <p>Creatorverse - Walkthrough - Watch Video</p>
@@ -33,4 +29,4 @@ Here's a walkthrough of implemented required features:
 
 ## Notes
 
-One of the main challenges was correctly configuring Supabase keys and Row Level Security while ensuring the frontend could safely perform CRUD operations. Debugging CSS application in React and understanding how assets and styles are loaded in Vite was also a valuable learning experience.
+**Challenging part**: Correctly configuring Supabase keys and Row Level Security while ensuring the frontend could safely perform CRUD operations. Debugging CSS application in React and understanding how assets and styles are loaded in Vite was also a valuable learning experience.
