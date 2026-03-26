@@ -20,7 +20,7 @@ Creatorverse is a React-based web application that allows users to view, add, ed
 
 <div>
     <a href="https://www.loom.com/share/36a0c9abf2044139981fc357f1f0417b">
-      <p>Creatorverse - Walkthrough - Watch Video</p>
+      <p>Creatorverse - Watch Video</p>
     </a>
     <a href="https://www.loom.com/share/36a0c9abf2044139981fc357f1f0417b">
       <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/36a0c9abf2044139981fc357f1f0417b-429e0be9d90cbd0c-full-play.gif#t=0.1">
