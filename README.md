@@ -1,4 +1,4 @@
-# Project name: Creatorverse
+# Creatorverse
 
 ## Description
 
